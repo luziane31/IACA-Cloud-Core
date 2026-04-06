@@ -1,4 +1,12 @@
-vosk
-pyaudio
-pyttsx3
-
+{
+  "historico": [],
+  "mapa_espacial": {
+    "usuario": [0, 0, 0],
+    "objetos": {
+      "porta": [3.5, 0, 0],
+      "cadeira": [1.2, 2.1, 0],
+      "mesa": [-2.0, 1.5, 0],
+      "sofá": [0, -3.0, 0]
+    }
+  }
+}
