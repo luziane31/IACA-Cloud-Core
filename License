@@ -1,42 +1,73 @@
+================================================================================
+SILVA-TECH HYBRID LICENSE v1.1
+Proprietary & Open-Source Hybrid License
+================================================================================
+Copyright (c) 2026 Luziane Aparecida da Silva (Dra. Tech) / SILVA-TECH
+All rights reserved.
 
-LICENSE
+1. DEFINITIONS
+"Software" means the source code, object code, documentation, modular 
+architectures (IACA-CORE), mathematical derivations (including Silva-Tech 
+Vacuum Density), and any other materials provided by the Licensor.
 
-Copyright (c) 2026 Luziane Aparecida da Silva
+"Licensee" means any person or entity that receives, uses, modifies or 
+distributes the Software.
 
-Todos os direitos reservados.
+2. GRANT OF LICENSE
+Subject to the terms and conditions of this License, the Licensor hereby grants 
+to the Licensee a perpetual, worldwide, non-exclusive, no-charge, royalty-free, 
+irrevocable copyright license to:
 
-1. PERMISSÕES CONCEDIDAS
+   a. reproduce, modify, prepare derivative works of, publicly display, 
+      publicly perform, sublicense, and distribute the Software and such 
+      derivative works;
+   b. use the Software for any purpose, including personal, educational 
+      and commercial purposes.
 
-É concedida permissão, gratuitamente, a qualquer pessoa que obtenha uma cópia deste software e arquivos associados (o "Software"), para:
+3. MANDATORY CONDITIONS
+The exercise of the rights granted above is expressly conditioned upon:
 
-- Utilizar o Software para fins pessoais, educacionais e comerciais
-- Modificar o Software
-- Distribuir cópias do Software
-- Incorporar o Software em projetos próprios, sejam eles abertos ou fechados
+   a. ATTRIBUTION: Every copy of the Software and every derivative work must 
+      prominently retain the copyright notice, this full license text, and the 
+      following attribution statement:
+      
+      "This software is based on SILVA-TECH IACA-CORE © 2026 Luziane Aparecida 
+      da Silva (Dra. Tech). All rights reserved."
 
-2. CONDIÇÕES OBRIGATÓRIAS
+   b. LICENSE PRESERVATION: This complete license notice must be included in 
+      all copies and in all substantial portions of the Software or derivative 
+      works.
 
-Qualquer uso do Software deve obedecer às seguintes condições:
+   c. TRADEMARK PROTECTION: The trademarks "SILVA-TECH", "IACA-CORE" and 
+      "Dra. Tech" may not be used to endorse or promote any derivative works 
+      or products without the prior written permission of the Licensor.
 
-- Atribuição obrigatória: deve ser mantido o crédito original à autora em qualquer redistribuição
-- Preservação da licença: esta licença deve acompanhar todas as cópias ou partes substanciais do Software
-- Identificação de alterações: modificações realizadas devem ser claramente indicadas
+4. RESTRICTIONS
+You may not:
+   - Remove or alter any copyright, trademark or license notices.
+   - Claim original authorship of the unmodified portions of the Software.
+   - Use the Software in any way that violates applicable law.
 
-3. RESTRIÇÕES
+5. PATENT LICENSE (if applicable)
+If the Licensor owns or controls any patent claims that are necessarily 
+infringed by the Software, the Licensor grants a perpetual, irrevocable, 
+non-exclusive, royalty-free patent license under those claims.
 
-- Não é permitido remover ou alterar os avisos de autoria e direitos autorais
-- Não é permitido reivindicar autoria original do Software
-- Não é permitido sublicenciar o Software como se fosse de autoria própria sem atribuição
-- Não é permitido redistribuir sem incluir esta licença
+6. DISCLAIMER OF WARRANTY AND LIMITATION OF LIABILITY
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR 
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, 
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE 
+LICENSOR OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER 
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, 
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE 
+SOFTWARE.
 
-4. LIMITAÇÃO DE RESPONSABILIDADE
+7. GOVERNING LAW AND JURISDICTION
+This License shall be governed by and construed in accordance with the laws 
+of the Federative Republic of Brazil. Any dispute arising from this License 
+shall be resolved exclusively in the courts of the city of Nova Serrana, 
+state of Minas Gerais, Brazil.
 
-O Software é fornecido "no estado em que se encontra", sem garantias de qualquer tipo, expressas ou implícitas. Em nenhuma circunstância a autora será responsável por quaisquer danos, perdas ou problemas decorrentes do uso do Software.
-
-5. DISTRIBUIÇÃO
-
-Ao redistribuir o Software (com ou sem modificações), você deve incluir:
-
-- Este texto de licença completo
-- O aviso de copyright original
-- A indicação de quaisquer alterações realizadas
+================================================================================
+Registered Trademark: SILVA-TECH™ (2026) | Central Architecture: IACA-CORE v5.1
+================================================================================
