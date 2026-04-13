@@ -1,0 +1,35 @@
+{
+    "network": "QNI-512",
+    "status": "LOCKED_BY_MATRIARCH",
+    "last_checkin": "2026-04-13T01:29:00Z",
+    "blocks": [
+        {
+            "timestamp": "2026-04-13T01:10:00Z",
+            "author": "Dra. Luziane Aparecida da Silva",
+            "type": "IACA_CORE",
+            "public_id_512": "b067586393df7e9ccaddd948290f0ee9318bcad002560678d2...",
+            "symbolic_value": 15000.0,
+            "level": "GOVERNANCA-MAXIMA"
+        },
+        {
+            "timestamp": "2026-04-13T01:25:00Z",
+            "author": "Dra. Luziane Aparecida da Silva",
+            "type": "IACA_CORE",
+            "public_id_512": "0820bc1170b6d48d48c397b36e3dafcf...",
+            "symbolic_value": 10000.0,
+            "level": "ULTRA-SECURE"
+        }
+    ],
+    "anchors": [
+        {
+            "type": "REAL_MAINNET",
+            "txid": "8f3c9a2b7d5e1f4a9b8c6d3e2f1a0b9c8d7e6f5a4b3c2d1e0f9a8b7c6d5e4f3a",
+            "root_hash": "1f8b0800000000000000b5b0e0f0a0c0..."
+        }
+    ],
+    "guardians": [
+        {"name": "Jade Maciel Oliveira da Silva", "share": "33.3%"},
+        {"name": "Laís Helena Rodrigues da Silva", "share": "33.3%"},
+        {"name": "Gabriela Marcia Barcelos da Silva", "share": "33.4%"}
+    ]
+}
